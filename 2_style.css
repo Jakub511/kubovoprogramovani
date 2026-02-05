@@ -1,0 +1,32 @@
+*{box-sizing: border-box;}
+
+body {
+margin: 0;
+background-color: #f2f4f8
+}
+
+.card {
+padding: 20px;
+border-radius: 15px;
+width: 300px;
+justify-content: center;
+background-color: white;
+align-content: center;
+}
+
+ .card img {
+width: 100%;
+border-radius: 16px;
+}
+
+.tlacitko{
+background-color:blue;
+border-radius: 15px;
+color:white;
+font-size: 15px;
+width: 50%;
+font-family: "Poppins", sans-serif;
+margin: 25%;
+padding: 10px;
+text-decoration: none;
+}
